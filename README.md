@@ -2,10 +2,12 @@
 
 - 📈 MSc Social Data Science @ University of Oxford  
 - 🌍 BA Geography with Social Data Science @ UCL  
-- ⭐️ Interests: NLP, GIS, Responsible AI, Natural Disaster Response
+- ⭐️ Interests: NLP, LLMs, GIS, Responsible AI, Computational Politics, Migration and Asylum Politics
 - 🧑🏻‍💻 Tools: Python, R, SQL
-- 🌐 Portfolio Website: [amikashima.github.io](https://amikashima.github.io) 
-- 🧩 Currently on medical leave, focusing on recovery while continuing to work on independent projects at a self-directed pace
+- 🔭 OII Profile: [oii.ox.ac.uk/people/profiles/ami-kashima/](https://amikashima.github.io](https://www.oii.ox.ac.uk/people/profiles/ami-kashima/
+  )
+- 🌐 Portfolio Website: [amikashima.github.io](https://amikashima.github.io)
+
 <!--
 **amikashima/amikashima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

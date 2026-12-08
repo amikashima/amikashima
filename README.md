@@ -2,8 +2,8 @@
 
 - 📈 MSc Social Data Science @ University of Oxford  
 - 🌍 BA Geography with Social Data Science @ UCL  
-- ⭐️ Interests: NLP, LLMs, GIS, Responsible AI, Computational Politics, Migration and Asylum Politics
-- 🧑🏻‍💻 Tools: Python, R, SQL
+- ⭐️ Interests: Computational Politics, Migration and Asylum Politics, NLP, LLMs, GIS, Responsible AI
+- 🧑🏻‍💻 Tools: Python, R
 - 🔭 OII Profile: [oii.ox.ac.uk/people/profiles/ami-kashima/](https://amikashima.github.io](https://www.oii.ox.ac.uk/people/profiles/ami-kashima/
   )
 - 🌐 Portfolio Website: [amikashima.github.io](https://amikashima.github.io)
